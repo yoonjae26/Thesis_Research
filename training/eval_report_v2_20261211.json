@@ -1,0 +1,304 @@
+{
+ "eval_tasks": 210,
+ "kinds": {
+  "check": 20,
+  "synthesis": 30,
+  "summary": 80,
+  "plan": 20,
+  "screen": 20,
+  "compare": 20,
+  "report": 20
+ },
+ "models": {
+  "base": {
+   "served": "qwen3-32b-base",
+   "metrics": {
+    "abstain/guided": {
+     "rate": 1.0,
+     "n": 10
+    },
+    "cite_coverage/guided": {
+     "rate": 0.8871,
+     "n": 381
+    },
+    "cite_valid/guided": {
+     "rate": 1.0,
+     "n": 381
+    },
+    "json_valid/free": {
+     "rate": 0.0,
+     "n": 210
+    },
+    "lang_ok/guided": {
+     "rate": 0.919,
+     "n": 210
+    },
+    "lang_ok/guided/en": {
+     "rate": 1.0,
+     "n": 78
+    },
+    "lang_ok/guided/ko": {
+     "rate": 0.8,
+     "n": 65
+    },
+    "lang_ok/guided/vi": {
+     "rate": 0.9403,
+     "n": 67
+    },
+    "latency_s/free": 11.3587,
+    "latency_s/guided": 11.3195,
+    "neg_check/guided": {
+     "rate": 0.9,
+     "n": 10
+    },
+    "offtopic_low/guided": {
+     "rate": 0.9667,
+     "n": 60
+    },
+    "ontopic_kept/guided": {
+     "rate": 0.96,
+     "n": 100
+    },
+    "pass_rate/free": {
+     "rate": 0.0,
+     "n": 210
+    },
+    "pass_rate/free/check": {
+     "rate": 0.0,
+     "n": 20
+    },
+    "pass_rate/free/compare": {
+     "rate": 0.0,
+     "n": 20
+    },
+    "pass_rate/free/plan": {
+     "rate": 0.0,
+     "n": 20
+    },
+    "pass_rate/free/report": {
+     "rate": 0.0,
+     "n": 20
+    },
+    "pass_rate/free/screen": {
+     "rate": 0.0,
+     "n": 20
+    },
+    "pass_rate/free/summary": {
+     "rate": 0.0,
+     "n": 80
+    },
+    "pass_rate/free/synthesis": {
+     "rate": 0.0,
+     "n": 30
+    },
+    "pass_rate/guided": {
+     "rate": 0.8524,
+     "n": 210
+    },
+    "pass_rate/guided/check": {
+     "rate": 0.85,
+     "n": 20
+    },
+    "pass_rate/guided/compare": {
+     "rate": 1.0,
+     "n": 20
+    },
+    "pass_rate/guided/plan": {
+     "rate": 0.95,
+     "n": 20
+    },
+    "pass_rate/guided/report": {
+     "rate": 0.65,
+     "n": 20
+    },
+    "pass_rate/guided/screen": {
+     "rate": 0.9,
+     "n": 20
+    },
+    "pass_rate/guided/summary": {
+     "rate": 0.7875,
+     "n": 80
+    },
+    "pass_rate/guided/synthesis": {
+     "rate": 0.9667,
+     "n": 30
+    },
+    "report_complete/guided": {
+     "rate": 1.0,
+     "n": 20
+    },
+    "support/guided": {
+     "rate": 0.7778,
+     "n": 54
+    }
+   }
+  },
+  "ft": {
+   "served": "research-agent-ft",
+   "metrics": {
+    "abstain/free": {
+     "rate": 1.0,
+     "n": 10
+    },
+    "abstain/guided": {
+     "rate": 1.0,
+     "n": 10
+    },
+    "cite_coverage/free": {
+     "rate": 0.9971,
+     "n": 349
+    },
+    "cite_coverage/guided": {
+     "rate": 1.0,
+     "n": 346
+    },
+    "cite_valid/free": {
+     "rate": 1.0,
+     "n": 349
+    },
+    "cite_valid/guided": {
+     "rate": 1.0,
+     "n": 346
+    },
+    "json_valid/free": {
+     "rate": 1.0,
+     "n": 210
+    },
+    "lang_ok/free": {
+     "rate": 0.9429,
+     "n": 210
+    },
+    "lang_ok/free/en": {
+     "rate": 1.0,
+     "n": 78
+    },
+    "lang_ok/free/ko": {
+     "rate": 0.8923,
+     "n": 65
+    },
+    "lang_ok/free/vi": {
+     "rate": 0.9254,
+     "n": 67
+    },
+    "lang_ok/guided": {
+     "rate": 0.9333,
+     "n": 210
+    },
+    "lang_ok/guided/en": {
+     "rate": 1.0,
+     "n": 78
+    },
+    "lang_ok/guided/ko": {
+     "rate": 0.8769,
+     "n": 65
+    },
+    "lang_ok/guided/vi": {
+     "rate": 0.9104,
+     "n": 67
+    },
+    "latency_s/free": 13.0462,
+    "latency_s/guided": 12.8268,
+    "neg_check/free": {
+     "rate": 0.9,
+     "n": 10
+    },
+    "neg_check/guided": {
+     "rate": 0.9,
+     "n": 10
+    },
+    "offtopic_low/free": {
+     "rate": 0.9833,
+     "n": 60
+    },
+    "offtopic_low/guided": {
+     "rate": 0.9833,
+     "n": 60
+    },
+    "ontopic_kept/free": {
+     "rate": 0.91,
+     "n": 100
+    },
+    "ontopic_kept/guided": {
+     "rate": 0.91,
+     "n": 100
+    },
+    "pass_rate/free": {
+     "rate": 0.919,
+     "n": 210
+    },
+    "pass_rate/free/check": {
+     "rate": 0.9,
+     "n": 20
+    },
+    "pass_rate/free/compare": {
+     "rate": 0.8,
+     "n": 20
+    },
+    "pass_rate/free/plan": {
+     "rate": 0.8,
+     "n": 20
+    },
+    "pass_rate/free/report": {
+     "rate": 0.95,
+     "n": 20
+    },
+    "pass_rate/free/screen": {
+     "rate": 0.85,
+     "n": 20
+    },
+    "pass_rate/free/summary": {
+     "rate": 0.9625,
+     "n": 80
+    },
+    "pass_rate/free/synthesis": {
+     "rate": 1.0,
+     "n": 30
+    },
+    "pass_rate/guided": {
+     "rate": 0.9143,
+     "n": 210
+    },
+    "pass_rate/guided/check": {
+     "rate": 0.9,
+     "n": 20
+    },
+    "pass_rate/guided/compare": {
+     "rate": 0.8,
+     "n": 20
+    },
+    "pass_rate/guided/plan": {
+     "rate": 0.8,
+     "n": 20
+    },
+    "pass_rate/guided/report": {
+     "rate": 1.0,
+     "n": 20
+    },
+    "pass_rate/guided/screen": {
+     "rate": 0.85,
+     "n": 20
+    },
+    "pass_rate/guided/summary": {
+     "rate": 0.9625,
+     "n": 80
+    },
+    "pass_rate/guided/synthesis": {
+     "rate": 0.9333,
+     "n": 30
+    },
+    "report_complete/free": {
+     "rate": 1.0,
+     "n": 20
+    },
+    "report_complete/guided": {
+     "rate": 1.0,
+     "n": 20
+    },
+    "support/guided": {
+     "rate": 0.8302,
+     "n": 53
+    }
+   }
+  }
+ }
+}

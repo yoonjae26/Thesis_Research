@@ -88,6 +88,34 @@ so real Vietnamese reports came out partly in English with empty sections. v2 fi
 quality gates: a language check with feedback retries, non-empty report sections, and a citation editor that rewrites
 paragraphs the evidence does not support.
 
+### Evaluation of v2 vs base on 10 held-out topics (210 tasks in English, Korean and Vietnamese, temperature 0)
+
+| Metric | Base | Fine-tuned v2 |
+|---|---|---|
+| Task pass rate, JSON enforced by the server (guided) | 85.2% | **91.4%** |
+| Task pass rate, no enforcement (free) | 0.0% | **91.9%** |
+| Valid JSON without enforcement | 0.0% | **100%** |
+| Full report task pass rate (guided) | 65% | **100%** |
+| Reports with every section filled | 100% | 100% |
+| Paragraphs with citations | 88.7% | **100%** |
+| Valid citation keys | 100% | 100% |
+| Output in the requested language: English | 100% | 100% |
+| Output in the requested language: Korean | 80.0% | **87.7%** |
+| Output in the requested language: Vietnamese | **94.0%** | 91.0% |
+| Claims supported (LLM judge) | 77.8% | **83.0%** |
+| Off-topic papers screened as low relevance | 96.7% | **98.3%** |
+| On-topic papers kept | **96%** | 91% |
+| Negative claims rejected | 90% | 90% |
+| Latency per call | 11.3 s | 12.8 s |
+
+Language and pass-rate figures are for guided decoding. Without enforcement v2 keeps the requested language in 94.3% of
+outputs (en 100%, ko 89.2%, vi 92.5%). In the app, the language check retries any output in the wrong language.
+Full report: [training/eval_report_v2_20261211.json](training/eval_report_v2_20261211.json).
+
+Real end-to-end run with v2 through the web UI (live APIs, English report, 13 sources found): 8 sources cited, 0 invalid
+keys, 12/13 claims supported, a fake `[S42]` added in the editor was flagged, Markdown and PDF export worked, no
+JavaScript errors. About 6 minutes from question to report.
+
 ### Evaluation of v1 on 10 held-out topics (180 tasks, temperature 0)
 
 | Metric | Base | Fine-tuned |
@@ -104,8 +132,6 @@ paragraphs the evidence does not support.
 | Latency per call | 7.8 s | 8.2 s |
 
 Full report: [training/eval_report_20261211.json](training/eval_report_20261211.json).
-
-The same evaluation for v2 (with language and report-completeness metrics) is the next step.
 
 Real end-to-end run with v1 (live APIs, Vietnamese, 8 sources), before and after fine-tuning:
 - Base: 1 paragraph without citation, 8/11 claims supported.
