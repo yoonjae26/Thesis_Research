@@ -1,0 +1,13 @@
+# Server-side (GPU) only
+torch
+transformers>=5.0
+trl>=1.0
+peft>=0.15
+bitsandbytes
+datasets
+accelerate
+llmcompressor
+vllm
+pyyaml
+httpx
+pydantic>=2.7

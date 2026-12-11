@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/uiOtc9IRWleV3gRdLq+/ysgF43Y</id>
+  <title>arXiv Query: search_query=all:hallucination AND all:detection&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-12-10T15:43:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:hallucination+AND+all:detection&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>1704</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.06959v1</id>
+    <title>OpenHalDet: A Unified Benchmark for Hallucination Detection across Diverse Generation Scenarios</title>
+    <updated>2026-06-05T06:38:40Z</updated>
+    <link href="https://arxiv.org/abs/2606.06959v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.06959v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hallucination detection is essential for the reliable deployment of large language models (LLMs). However, existing evaluations face two core challenges: inconsistent inference configuration and evaluation, and limited coverage of downstream domains and tasks. Consequently, reported detector performance is often difficult to compare, reproduce, and generalize beyond specific experimental settings. We introduce OpenHalDet, a unified benchmark for hallucination detection across diverse generation scenarios. OpenHalDet standardizes the evaluation pipeline, from prompt construction and response generation to truthfulness annotation, detector scoring, and metric computation. It supports heterogeneous detector families under different access settings, including black-box methods that use only generated outputs, gray-box methods that rely on probability-based signals, and white-box methods that exploit internal model signals. By bringing diverse tasks, models, and detectors into a shared framework, OpenHalDet enables controlled comparison and provides a systematic view of how different detection paradigms behave in LLM applications. We release OpenHalDet as an open and extensible codebase to facilitate reproducible evaluation and future development of hallucination detection methods. The code and datasets are available at https://github.com/Nellie179/Hallucination-Detection.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-05T06:38:40Z</published>
+    <arxiv:comment>Preprint. Code and data are available at https://github.com/Nellie179/Hallucination-Detection</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xinyi Li</name>
+    </author>
+    <author>
+      <name>Zhen Fang</name>
+    </author>
+    <author>
+      <name>Yongxin Deng</name>
+    </author>
+    <author>
+      <name>Jinyuan Luo</name>
+    </author>
+    <author>
+      <name>Hongnan Ma</name>
+    </author>
+    <author>
+      <name>Changdae Oh</name>
+    </author>
+    <author>
+      <name>Zijing Shi</name>
+    </author>
+    <author>
+      <name>Shanshan Ye</name>
+    </author>
+    <author>
+      <name>Hanchen Wang</name>
+    </author>
+    <author>
+      <name>Shu-Lin Chen</name>
+    </author>
+    <author>
+      <name>Yadan Luo</name>
+    </author>
+    <author>
+      <name>Mengyue Yang</name>
+    </author>
+    <author>
+      <name>Sean Du</name>
+    </author>
+    <author>
+      <name>Sharon Li</name>
+    </author>
+    <author>
+      <name>Ling Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.27041v3</id>
+    <title>Robustness of Internal Signals for Hallucination Detection in Vision-Language Models</title>
+    <updated>2026-12-03T18:41:54Z</updated>
+    <link href="https://arxiv.org/abs/2610.27041v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.27041v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When given an image and a text prompt, vision-language models (VLMs) can produce seemingly sophisticated text responses. However, they are also prone to hallucinate objects in their output, which can have detrimental consequences in safety-critical applications. To detect these hallucinations, certain methods interestingly leverage internal signals from the VLM as it generates the text response; potentially, these methods use the same signals that led to a hallucination to detect it. We conduct an in-depth analysis to understand the robustness of these detection methods. First, we show that a naive baseline of a generated word's token position in the VLM text response achieves competitive performance. Further, we reveal how some detection methods rely on token position and use this heuristic as a shortcut. Second, we explore detection methods' sensitivity to language and vision modalities. Our experiments suggest that strong detection performance is often driven by detecting language-based hallucinations, and when methods rely on token position, they tend to be less visually grounded and exhibit reduced robustness when hallucinations occur earlier in a text response. Lastly, we demonstrate that different detection methods can carry complementary signals; when ensembling methods together, adding weaker methods to an ensemble of higher performing ones still offers performance improvements. Altogether, while there may be useful internal VLM signals to detect hallucinations, our investigation reveals important limitations of the current methods that try to leverage them.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T17:34:35Z</published>
+    <arxiv:comment>NeurIPS 2026 Evaluations and Datasets track. Code is available at https://github.com/princetonvisualai/hallucination-detection-robustness</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Allison Chen</name>
+    </author>
+    <author>
+      <name>William Yang</name>
+    </author>
+    <author>
+      <name>Salma Abdel Magid</name>
+    </author>
+    <author>
+      <name>Jonathan Williams</name>
+    </author>
+    <author>
+      <name>Olga Russakovsky</name>
+    </author>
+    <author>
+      <name>Esin Tureci</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.09886v2</id>
+    <title>Probabilistic distances-based hallucination detection in LLMs with RAG</title>
+    <updated>2026-02-24T19:13:55Z</updated>
+    <link href="https://arxiv.org/abs/2506.09886v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.09886v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Detecting hallucinations in large language models (LLMs) is critical for their safety in many applications. Without proper detection, these systems often provide harmful, unreliable answers. In recent years, LLMs have been actively used in retrieval-augmented generation (RAG) settings. However, hallucinations remain even in this setting, and while numerous hallucination detection methods have been proposed, most approaches are not specifically designed for RAG systems. To overcome this limitation, we introduce a hallucination detection method based on estimating the distances between the distributions of prompt token embeddings and language model response token embeddings. The method examines the geometric structure of token hidden states to reliably extract a signal of factuality in text, while remaining friendly to long sequences. Extensive experiments demonstrate that our method achieves state-of-the-art or competitive performance. It also has transferability from solving the NLI task to the hallucination detection task, making it a fully unsupervised and efficient method with a competitive performance on the final task.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-11T15:59:15Z</published>
+    <arxiv:comment>Updated approach to constructing a hallucination detection score. Added results from experiments with the NLI task. The approach with trainable deep kernels has been removed, with a focus on the unsupervised approach</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Rodion Oblovatny</name>
+    </author>
+    <author>
+      <name>Alexandra Kuleshova</name>
+    </author>
+    <author>
+      <name>Konstantin Polev</name>
+    </author>
+    <author>
+      <name>Alexey Zaytsev</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,18 @@
+run_name: research-agent-qwen3-32b-sft-v2
+base_model: Qwen/Qwen3-32B   # HF id or local folder; env BASE_MODEL overrides
+dataset_version: ra-sft-2026.12.2
+train_file: training/data/sft_train.jsonl
+eval_file: training/data/sft_val.jsonl
+output_dir: training/models/research-agent-qwen3-32b-sft-v2
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+training:
+  learning_rate: 1.0e-4
+  num_train_epochs: 2
+  max_seq_length: 6144
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 8
+  eval_steps: 15

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thesis — Evidence-first research agent</title>
+  <meta name="theme-color" content="#10261f">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <a class="brand" href="#/">
+        <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 6H6v20h4M22 6h4v20h-4" fill="none" stroke="#10261f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 16.5l3 3 6-7" fill="none" stroke="#10261f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><b>thesis<i>.</i></b><small data-i18n="Evidence-first research agent">Evidence-first research agent</small></span>
+      </a>
+      <a class="btn primary block" href="#/new" id="nav-new">＋ <span data-i18n="New research">New research</span></a>
+      <nav>
+        <a href="#/" class="nav" id="nav-home" data-i18n="All research sessions">All research sessions</a>
+        <div class="nav-label" data-i18n="Recent">Recent</div>
+        <div id="recent"></div>
+      </nav>
+      <div class="health" id="health"><span class="dot"></span><span data-i18n="Connecting…">Connecting…</span></div>
+      <label class="ui-lang"><span data-i18n="Interface language">Interface language</span><select id="ui-lang"></select></label>
+      <div class="side-foot">© 2026 <a href="https://github.com/yoonjae26" target="_blank" rel="noopener">yoonjae26</a> · <a href="https://github.com/yoonjae26/Thesis_Research" target="_blank" rel="noopener">GitHub</a></div>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <div id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-scrim" data-close></div>
+    <section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <button class="icon-btn drawer-x" data-close aria-label="Close" data-i18n-label="Close">✕</button>
+      <div id="drawer-body"></div>
+    </section>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+  <script src="/i18n.js"></script>
+  <script src="/md.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

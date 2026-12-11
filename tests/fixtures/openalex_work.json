@@ -1,0 +1,418 @@
+{
+ "id": "https://openalex.org/W7162636055",
+ "doi": "https://doi.org/10.48550/arxiv.2605.27905",
+ "display_name": "AI Research Agents Narrow Scientific Exploration",
+ "publication_year": 2026,
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5125412079",
+    "display_name": "Yixuan Tang",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0006-0838-8654",
+    "observed_orcids": [
+     "https://orcid.org/0009-0006-0838-8654"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I200769079",
+     "display_name": "Hong Kong University of Science and Technology",
+     "ror": "https://ror.org/00q4vv597",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I200769079"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tang, Yixuan",
+   "raw_affiliation_strings": [
+    "The Hong Kong University of Science and Technology"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The Hong Kong University of Science and Technology",
+     "institution_ids": [
+      "https://openalex.org/I200769079"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100657565",
+    "display_name": "Yi Yang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8863-112X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8863-112X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I200769079",
+     "display_name": "Hong Kong University of Science and Technology",
+     "ror": "https://ror.org/00q4vv597",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I200769079"
+     ]
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yang, Yi",
+   "raw_affiliation_strings": [
+    "The Hong Kong University of Science and Technology"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The Hong Kong University of Science and Technology",
+     "institution_ids": [
+      "https://openalex.org/I200769079"
+     ]
+    }
+   ]
+  }
+ ],
+ "abstract_inverted_index": {
+  "AI": [
+   0,
+   97
+  ],
+  "research": [
+   1,
+   57,
+   98
+  ],
+  "agents": [
+   2,
+   99
+  ],
+  "now": [
+   3
+  ],
+  "support": [
+   4
+  ],
+  "large-scale": [
+   5
+  ],
+  "AI-assisted": [
+   6
+  ],
+  "scientific": [
+   7,
+   15,
+   37,
+   93,
+   109
+  ],
+  "discovery.": [
+   8
+  ],
+  "We": [
+   9
+  ],
+  "examine": [
+   10
+  ],
+  "whether": [
+   11
+  ],
+  "AI-generated": [
+   12,
+   46,
+   74,
+   83
+  ],
+  "ideas": [
+   13,
+   34,
+   47,
+   75,
+   84
+  ],
+  "broaden": [
+   14
+  ],
+  "exploration": [
+   16
+  ],
+  "or": [
+   17
+  ],
+  "primarily": [
+   18
+  ],
+  "reinforce": [
+   19
+  ],
+  "existing": [
+   20
+  ],
+  "work.": [
+   21
+  ],
+  "Using": [
+   22
+  ],
+  "five": [
+   23,
+   27
+  ],
+  "agent": [
+   24
+  ],
+  "frameworks": [
+   25
+  ],
+  "and": [
+   26
+  ],
+  "large": [
+   28
+  ],
+  "language": [
+   29
+  ],
+  "models,": [
+   30
+  ],
+  "we": [
+   31
+  ],
+  "generate": [
+   32
+  ],
+  "219,655": [
+   33
+  ],
+  "for": [
+   35
+  ],
+  "different": [
+   36
+  ],
+  "fields.": [
+   38
+  ],
+  "Across": [
+   39
+  ],
+  "experiments,": [
+   40
+  ],
+  "four": [
+   41
+  ],
+  "consistent": [
+   42
+  ],
+  "patterns": [
+   43
+  ],
+  "emerge.": [
+   44
+  ],
+  "First,": [
+   45
+  ],
+  "are": [
+   48,
+   85
+  ],
+  "more": [
+   49
+  ],
+  "concentrated": [
+   50
+  ],
+  "than": [
+   51,
+   67,
+   106
+  ],
+  "human-authored": [
+   52
+  ],
+  "papers": [
+   53
+  ],
+  "within": [
+   54
+  ],
+  "the": [
+   55,
+   91
+  ],
+  "same": [
+   56
+  ],
+  "area.": [
+   58
+  ],
+  "Second,": [
+   59
+  ],
+  "they": [
+   60
+  ],
+  "remain": [
+   61
+  ],
+  "much": [
+   62
+  ],
+  "closer": [
+   63
+  ],
+  "to": [
+   64,
+   103,
+   107
+  ],
+  "starting": [
+   65
+  ],
+  "literature": [
+   66
+  ],
+  "later": [
+   68
+  ],
+  "human": [
+   69,
+   80
+  ],
+  "follow-on": [
+   70
+  ],
+  "work": [
+   71
+  ],
+  "does.": [
+   72
+  ],
+  "Third,": [
+   73
+  ],
+  "align": [
+   76
+  ],
+  "less": [
+   77
+  ],
+  "with": [
+   78
+  ],
+  "future": [
+   79
+  ],
+  "research.": [
+   81
+  ],
+  "Last,": [
+   82
+  ],
+  "located": [
+   86
+  ],
+  "in": [
+   87
+  ],
+  "lower-impact": [
+   88
+  ],
+  "regions": [
+   89
+  ],
+  "of": [
+   90
+  ],
+  "historical": [
+   92
+  ],
+  "landscape.": [
+   94
+  ],
+  "Overall,": [
+   95
+  ],
+  "current": [
+   96
+  ],
+  "appear": [
+   100
+  ],
+  "better": [
+   101
+  ],
+  "suited": [
+   102
+  ],
+  "local": [
+   104
+  ],
+  "elaboration": [
+   105
+  ],
+  "broadening": [
+   108
+  ],
+  "exploration.": [
+   110
+  ]
+ },
+ "primary_location": {
+  "id": "pmh:oai:arXiv.org:2605.27905",
+  "doi": "https://doi.org/10.48550/arxiv.2605.27905",
+  "is_oa": true,
+  "landing_page_url": "https://arxiv.org/abs/2605.27905",
+  "pdf_url": "https://arxiv.org/pdf/2605.27905",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "type": "preprint"
+}
